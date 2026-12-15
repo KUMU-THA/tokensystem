@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><title>Wizklub Hospital – Skip the queue</title></head>
+<body data-page="home"><div id="siteHeader"></div>
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <span class="pill">❤️ Welcome to Wizklub Hospital</span>
+    <h1>Trusted care for <span class="rot" id="rot">kids</span></h1>
+    <p>Skip the long waiting lines. Create a token in a minute, get your QR code and scan it on your phone to see your token, doctor and room.</p>
+    <div class="row"><a class="btn pulse" href="token.html">Get my token</a><a class="btn alt" href="#about">About the hospital</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="orbit-wrap">
+      <i class="orb-ring a"></i><i class="orb-ring b"></i>
+      <div class="core">❤️</div>
+      <span class="sat" style="--a:0deg;--r:115px;--d:16s">🩺</span>
+      <span class="sat" style="--a:120deg;--r:115px;--d:16s">💊</span>
+      <span class="sat" style="--a:240deg;--r:115px;--d:16s">💉</span>
+      <span class="sat rev" style="--a:0deg;--r:170px;--d:26s">🦷</span>
+      <span class="sat rev" style="--a:90deg;--r:170px;--d:26s">🧬</span>
+      <span class="sat rev" style="--a:180deg;--r:170px;--d:26s">👶</span>
+      <span class="sat rev" style="--a:270deg;--r:170px;--d:26s">👀</span>
+    </div>
+    <svg class="ecg" viewBox="0 0 300 60"><path pathLength="1" d="M0 30H70L85 30L95 6L110 54L122 30H190L202 20L212 38L222 30H300"/></svg>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+
+<section id="about" class="sec wrap">
+  <div class="two">
+    <div data-reveal><h2>About Wizklub Hospital</h2>
+      <p class="lead">Wizklub Hospital looks after patients of every age, from newborn babies to grandparents. Our doctors, nurses and staff work as one team to make every visit calm, clear and quick.</p>
+      <p class="lead">This token system helps families skip crowded queues. Register, scan, relax, and we will call you when the doctor is ready.</p></div>
+    <div class="stats" data-reveal>
+      <div class="stat" data-tilt><b data-stat="depts">0</b><span>Departments</span></div>
+      <div class="stat" data-tilt><b data-stat="docs">0</b><span>Doctors</span></div>
+      <div class="stat" data-tilt><b data-stat="mins">0</b><span>Minutes per visit (estimate)</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="ages" class="sec wrap"><h2 data-reveal>Care for every age</h2><p class="sub" data-reveal>One hospital for the whole family.</p>
+  <div class="grid">
+    <div class="age" data-reveal data-tilt><b>👶</b><h3>Babies &amp; Kids</h3><p>Check-ups, vaccines and gentle care</p></div>
+    <div class="age" data-reveal data-tilt><b>🧑‍🎓</b><h3>Teens</h3><p>Growth, skin, dental and eye care</p></div>
+    <div class="age" data-reveal data-tilt><b>🧑</b><h3>Adults</h3><p>Heart, bones, general health and more</p></div>
+    <div class="age" data-reveal data-tilt><b>🧓</b><h3>Seniors</h3><p>Regular check-ups and comfortable care</p></div>
+  </div>
+</section>
+
+<section id="doctors" class="sec wrap"><h2 data-reveal>Our doctors</h2><p class="sub" data-reveal>Pick a department to see who is available.</p>
+  <div class="fchips" id="docFilter"></div><div class="dgrid" id="docGrid"></div></section>
+
+<section id="how" class="sec wrap"><h2 data-reveal>How it works</h2>
+  <div class="grid three">
+    <div class="how" data-reveal data-tilt><i>1</i><h3>Fill the form</h3><p>Name, date of birth, phone number and the doctor you want to meet.</p></div>
+    <div class="how" data-reveal data-tilt><i>2</i><h3>Get your QR</h3><p>Your token number and a QR code are created instantly.</p></div>
+    <div class="how" data-reveal data-tilt><i>3</i><h3>Scan and wait</h3><p>Scan with your phone camera to see token, doctor, room and time.</p></div>
+  </div>
+  <div class="row center"><a class="btn pulse" href="token.html">Start now</a></div>
+</section>
+</main>
+<div id="siteFooter"></div><script src="app.js"></script></body></html>

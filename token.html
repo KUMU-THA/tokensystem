@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><title>Create Token – Wizklub Hospital</title></head>
+<body data-page="token"><div id="siteHeader"></div>
+<main class="wrap page">
+  <ol class="steps"><li class="on">Details</li><li>Token</li><li>QR code</li></ol>
+  <form id="tokenForm" class="panel narrow mid" novalidate>
+    <h1>Create a token</h1><p class="sub">Tell us about the patient.</p>
+    <div class="field"><label for="name">Patient name</label><input id="name" maxlength="40" placeholder="e.g. Aarav Kumar" autocomplete="off"><small class="err"></small></div>
+    <div class="cols">
+      <div class="field"><label for="dob">Date of birth</label><input id="dob" type="date"><small class="err"></small></div>
+      <div class="field"><label for="age">Age</label><input id="age" readonly placeholder="Auto from DOB"></div>
+    </div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"><small class="err"></small></div>
+    <div class="field"><label>Which department?</label><div class="dchips" id="deptChips"></div><small class="err" id="deptErr"></small></div>
+    <div class="field"><label for="doctor">Which doctor?</label><select id="doctor" disabled><option value="">Choose a department first</option></select><small class="err"></small></div>
+    <button class="btn wide" type="submit">Generate token</button>
+  </form>
+</main>
+<div id="siteFooter"></div><script src="app.js"></script></body></html>

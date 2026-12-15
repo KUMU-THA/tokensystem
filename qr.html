@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><title>Your QR – Wizklub Hospital</title></head>
+<body data-page="qr"><div id="siteHeader"></div>
+<main class="wrap page">
+  <ol class="steps"><li class="done">Details</li><li class="done">Token</li><li class="on">QR code</li></ol>
+  <div id="qrMain" class="two qr-two">
+    <section class="panel qr-info">
+      <span class="pill ok">✔ Token created</span>
+      <small class="eyebrow">Token number</small><div class="pv-no" id="qNo">–</div>
+      <dl class="mini"><div><dt>Patient</dt><dd id="qName"></dd></div><div><dt>Doctor</dt><dd id="qDoc"></dd></div><div><dt>Department</dt><dd id="qDept"></dd></div><div><dt>Room</dt><dd id="qRoom"></dd></div><div><dt>Issued</dt><dd id="qIssued"></dd></div><div><dt>Expected</dt><dd id="qExp"></dd></div></dl>
+      <div class="row"><a class="btn alt" href="token.html">New token</a><a class="btn alt" href="manage.html">Token desk</a></div>
+    </section>
+    <section class="panel qr-card">
+      <h2>Scan with your phone</h2><p class="sub">Open the camera and point it here.</p>
+      <div class="qr-frame"><div id="qrcode"></div><i class="scanline"></i></div>
+      <div class="row center"><button class="btn" id="dl">Download QR</button><button class="btn alt" onclick="print()">Print</button></div>
+      <div class="notice" id="notice" hidden></div>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script></body></html>
